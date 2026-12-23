@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <filter id="edge" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="5" seed="9" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="135" xChannelSelector="R" yChannelSelector="G"/>
+      <feGaussianBlur stdDeviation="1.1"/>
+    </filter>
+    <radialGradient id="leaf">
+      <stop stop-color="#879d7b"/>
+      <stop offset=".72" stop-color="#a9bc91" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#b3bd91" stop-opacity=".3"/>
+    </radialGradient>
+    <radialGradient id="peach">
+      <stop stop-color="#f2ab85"/>
+      <stop offset="1" stop-color="#f8cdad" stop-opacity=".35"/>
+    </radialGradient>
+  </defs>
+  <g filter="url(#edge)">
+    <ellipse fill="url(#leaf)" opacity=".47" cx="454" cy="409" rx="268" ry="311"/>
+    <ellipse fill="url(#leaf)" opacity=".39" cx="532" cy="329" rx="202" ry="211"/>
+    <ellipse fill="url(#peach)" opacity=".65" cx="243" cy="522" rx="190" ry="198"/>
+    <ellipse fill="url(#peach)" opacity=".35" cx="294" cy="245" rx="166" ry="166"/>
+  </g>
+  <path fill="none" stroke="#c89539" stroke-linecap="round" opacity=".75"
+    d="M133 342h1m-2-15h2m-9-20h2m67-169h1m382 15h1m67 9h2m22 21h2m53 123h1m-7 23h3m-2 58h1m-37 195h3m21 23h1M173 660h1m-38-41h3m-43-70h4m11-19h1m7-51h2" stroke-width="3"/>
+  <path fill="none" stroke="#ce974a" stroke-linecap="round" opacity=".52"
+    d="M107 379h1m21-57h1m26-89h1m502-35h2m39 81h1m28 68h2m-17 246h1m-553 74h1m-41-61h2m-45-96h1" stroke-width="6"/>
+</svg>

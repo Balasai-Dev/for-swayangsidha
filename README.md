@@ -1,5 +1,7 @@
 # A little reminder, just for you
 
+[Read the letter for Swayangsidha](https://ravitejapawan.github.io/for-swayangsidha/)
+
 A one-page keepsake for Swayangsidha Satapathy from Bala Sai Durga Raviteja Nallaganchu. The letter, illustrations, fonts and eight interactive reminders are bundled here. The page needs no build, account, API keys or external requests.
 
 ## Preview
@@ -31,12 +33,14 @@ The full original letter remains readable if the script is unavailable. For a di
 
 ## Publish on GitHub Pages
 
-Publishing will make the names and original portrait file publicly accessible. Check that you are comfortable sharing both before publishing.
+GitHub Pages publishes the names and original portrait file publicly. The live site uses the root of `main` in [ravitejapawan/for-swayangsidha](https://github.com/ravitejapawan/for-swayangsidha). To update it, commit your changes and run `git push origin main`.
 
-1. On GitHub, create a public repository named `slambook` with `main` as its default branch.
+To publish a separate copy on your own account, follow these steps.
+
+1. On GitHub, create a public repository named `for-swayangsidha` with `main` as its default branch.
 2. Use **Add file → Upload files** or the **uploading an existing file** link in an empty repository. Drag in `index.html`, `styles.css`, `script.js`, `README.md` and the entire `assets/` folder. Keep `index.html` at the repository root. Commit to `main`.
 3. Go to **Settings → Pages → Build and deployment**. Set **Source** to **Deploy from a branch**, select **main** and **/(root)**, and click **Save**.
-4. Check the Pages deployment under **Actions**. When it succeeds, use **Visit site** under **Settings → Pages**. For this repository the usual URL is `https://YOUR-USERNAME.github.io/slambook/`.
+4. Check the Pages deployment under **Actions**. When it succeeds, use **Visit site** under **Settings → Pages**. The usual URL is `https://YOUR-USERNAME.github.io/for-swayangsidha/`.
 5. Test the live page on a phone. Check the three portraits, follow **A note for you**, and activate **One more little reminder** twice.
 
 Keep all paths relative. Future commits to `main` trigger a new deployment. See [GitHub’s publishing instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) for details.

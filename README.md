@@ -1,6 +1,6 @@
 # A little reminder, just for you
 
-[Read the letter for Swayangsidha](https://ravitejapawan.github.io/for-swayangsidha/)
+[Read the letter for Swayangsidha](https://balasai-dev.github.io/for-swayangsidha/)
 
 A one-page keepsake for Swayangsidha Satapathy from Bala Sai Durga Raviteja Nallaganchu. The letter, illustrations, fonts and eight interactive reminders are bundled here. The page needs no build, account, API keys or external requests.
 
@@ -33,7 +33,7 @@ The full original letter remains readable if the script is unavailable. For a di
 
 ## Publish on GitHub Pages
 
-GitHub Pages publishes the names and original portrait file publicly. The live site uses the root of `main` in [ravitejapawan/for-swayangsidha](https://github.com/ravitejapawan/for-swayangsidha). To update it, commit your changes and run `git push origin main`.
+GitHub Pages publishes the names and original portrait file publicly. The live site uses the root of `main` in [Balasai-Dev/for-swayangsidha](https://github.com/Balasai-Dev/for-swayangsidha). To update it, commit your changes and run `git push origin main`.
 
 To publish a separate copy on your own account, follow these steps.
 
